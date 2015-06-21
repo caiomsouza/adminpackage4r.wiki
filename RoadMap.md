@@ -1,15 +1,16 @@
-Welcome to the adminpackage4r wiki!
+##Welcome to the adminpackage4r wiki!
 
-RoadMap
+##RoadMap
 
-0.2
+##0.2
 * Write Packages infos to a Table on PostgreSQL
 * Write Packages infos to a TXT File (Use write.table)
 * Create a Dashboard with R Packages in Pentaho
 
-Codes to use:
+##Codes to use:
 
-installed.packages.data = installed.packages()
-head(installed.packages.data)
-packages<-installed.packages.data[,1]
-is.element("sqldf", packages)
+
+installed.packages.data = installed.packages()<BR>
+head(installed.packages.data)<BR>
+packages<-installed.packages.data[,1]<BR>
+is.element("sqldf", packages)<BR>
